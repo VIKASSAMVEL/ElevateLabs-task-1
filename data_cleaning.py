@@ -141,10 +141,10 @@ if 'date_added' in df_cleaned.columns:
             return pd.NaT
         try:
             return pd.to_datetime(date_str.strip(), format='%B %d, %Y')
-        except:
+        except Exception:
             return pd.NaT
     
-    df_cleaned['date_added_parsed'] = df_cleaned['date_added'].apply(parse_date)
+    df_cleaned['date_added_parsed'] = df_cleaned['date_added'].apply(parse_date)  # type: ignore
     valid_dates = df_cleaned['date_added_parsed'].notna().sum()
     print(f"   - 'date_added': Parsed {valid_dates} valid dates to datetime format")
 
