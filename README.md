@@ -1,7 +1,7 @@
 # Netflix Movies and TV Shows - Data Cleaning and Preprocessing
 
 ## 📌 Task Overview
-**Data Analyst Internship - Task 1**
+**Data Analyst Internship - Task 1 at Elevate Labs**
 
 This project demonstrates data cleaning and preprocessing skills on the Netflix Movies and TV Shows dataset from Kaggle. The objective is to identify and fix common data quality issues including missing values, duplicates, inconsistent formats, and incorrect data types.
 
