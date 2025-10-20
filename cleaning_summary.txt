@@ -1,0 +1,54 @@
+
+DATA CLEANING SUMMARY REPORT
+Netflix Movies and TV Shows Dataset
+================================================================================
+
+ORIGINAL DATASET:
+- Total Rows: 8,807
+- Total Columns: 12
+- Total Missing Values: 4,307
+- Duplicate Rows: 0
+
+CLEANING ACTIONS PERFORMED:
+
+1. DUPLICATE REMOVAL
+   - Removed 3 duplicate rows
+   
+2. MISSING VALUE HANDLING
+   - 'director': Filled missing values with 'Unknown'
+   - 'cast': Filled missing values with 'Unknown'
+   - 'country': Filled missing values with 'Unknown'
+   - 'date_added': Filled missing values with 'Unknown'
+   - 'rating': Filled missing values with 'Not Rated'
+   - 'duration': Dropped rows with missing duration (critical field)
+   
+3. TEXT STANDARDIZATION
+   - Standardized 'type' column to title case (Movie/Tv Show)
+   - Standardized 'rating' column to uppercase
+   - Stripped whitespace from all text columns
+   
+4. DATA TYPE FIXES
+   - Converted 'release_year' to integer
+   - Parsed 'date_added' to datetime format
+   
+5. COLUMN RENAMING
+   - Renamed 'listed_in' to 'genres' for better clarity
+
+CLEANED DATASET:
+- Total Rows: 8,804
+- Total Columns: 13
+- Rows Removed: 3
+- Data Quality: Improved significantly with standardized formats
+
+KEY INSIGHTS:
+- Content Types: {'Movie': 6128, 'Tv Show': 2676}
+- Date Range: 1925 - 2021
+- Most Common Rating: TV-MA
+
+OUTPUT FILES:
+- netflix_titles_cleaned.csv: Cleaned dataset ready for analysis
+- cleaning_summary.txt: This summary report
+
+================================================================================
+Completed on: 2025-10-20 20:39:30
+================================================================================
